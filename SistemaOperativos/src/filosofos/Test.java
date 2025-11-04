@@ -42,5 +42,7 @@ public class Test {
         mesa.mostrarMetricas();
         
         System.out.println("=== Simulacion Terminada ===");
+        
+        // Si todo sale bien, tenes que ver esto sere dea
     }
 }
